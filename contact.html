@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>BB Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1 class="font">Bingo Bakes</h1>
+    </header>
+    <nav>
+<a href="index.html">Home</a>&nbsp
+<a href="staff.html">Staff</a>&nbsp
+<a href="contact.html">Contact Us</a>
+</nav>
+    <div id="c">
+			<h2>Contact Us</h2>
+			<p>
+				<label for="name">Name:</label>
+				<input type="text" name="Name" id="name" required>
+			</p>
+			<p>
+				<label for="email">Email:</label>
+				<input type="email" name="Email" id="email" required>
+			</p>
+			<p>
+				<label for="type">Select Type of Query:</label>
+				<select id="type">
+					<option value="Product" selected>Product</option>
+					<option value="Times" selected>Times</option>
+					<option value="Company" selected>Company</option>
+					<option value="Other" selected>Other</option>
+				</select>
+				<hr>
+				<p id="form1">Select Favourite Flavour</p>
+					<input type="radio" id="chocolate" name="fav_flav" value="chocolate">
+					<label for="chocolate">Chocolate</label><br>
+					<input type="radio" id="vanilla" name="fav_flav" value="vanilla">
+					<label for="vanilla" id="fix">Vanilla</label><br>
+					<input type="radio" id="strawberry" name="fav_flav" value="strawberry">
+					<label for="chocolate">Strawberry</label><br>
+			</p>
+		</form>
+			<input type="submit" value="Submit Form">
+    </div>
+    <footer>
+      <p><i>Copyright © 2026 Bingo Bakes</i></p>
+    </footer>
+  </body>
+</html>
